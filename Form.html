@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        body{
+            background-image: url(https://img.stablecog.com/insecure/1920w/aHR0cHM6Ly9iLnN0YWJsZWNvZy5jb20vMjhiZTQ5N2UtMjA0NS00MTM5LWJmMjUtOGJkY2VlY2FhMDEwLmpwZWc.webp);
+        }
+
+        div{
+            box-shadow: 15px 15px 15px rgb(0, 0, 0);
+            border: 5px solid black;
+            border-radius: 50px;
+            color: aliceblue;
+            width: 40%;
+            font-size: xx-large;
+            font-weight: bolder;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        input{
+            width: 300px;
+            height: 40px;
+            border: 3px solid black;
+            border-radius: 30px;
+        }
+
+        button{
+            width: 150px;
+            height: 40px;
+            background-color: black;
+            color: white;
+            font-size: large;
+            border-radius: 30px;
+        }
+
+        td{
+            padding-bottom: 30px;
+        }
+
+        /* ----------------------- */
+        /* ADDED CSS STARTS HERE   */
+        /* ----------------------- */
+
+        body{
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+
+            /* darken background to look like mentor's */
+            background-color: rgba(0,0,0,0.4);
+            background-blend-mode: darken;
+        }
+
+        div{
+            padding: 20px;  /* form box smaller & cleaner */
+        }
+
+        button{
+            margin-left: 50px;  /* centers button similar to mentor */
+        }
+
+        td{
+            padding-right: 20px; /* spacing between label and input */
+        }
+
+        /* ----------------------- */
+        /* ADDED CSS ENDS HERE     */
+        /* ----------------------- */
+
+    </style>
+</head>
+
+<body>
+    <div>
+        <h1>Login HERE</h1>
+        <form>
+            <table>
+                <tr>
+                    <td><label for="na">Name</label></td>
+                    <td><input type="text" id="na"></td>
+                </tr>
+
+                <tr>
+                    <td><label for="nu">Number</label></td>
+                    <td><input type="number"></td>
+                </tr>
+
+                <tr>
+                    <td><label for="em">Email</label></td>
+                    <td><input type="email"></td>
+                </tr>
+
+                <tr>
+                    <td><label for="pa">Password</label></td>
+                    <td><input type="password"></td>
+                </tr>
+
+                <tr>
+                    <td><button>Login</button></td>
+                </tr>
+            </table>
+        </form>
+    </div>
+</body>
+</html>
